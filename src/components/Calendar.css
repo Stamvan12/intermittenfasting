@@ -1,0 +1,59 @@
+/* General Calendar Styling */
+.react-calendar {
+  width: 100%;
+  background: var(--white);
+  border: 2px solid var(--foreground);
+  border-radius: 8px;
+  box-shadow: var(--neobrutal-shadow);
+  padding: 1rem;
+  font-family: inherit;
+}
+
+/* Navigation Buttons */
+.react-calendar__navigation button {
+  font-weight: bold;
+  font-size: 1.25rem;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.react-calendar__navigation button:hover {
+  background-color: var(--primary);
+}
+
+.react-calendar__navigation button:disabled {
+  background-color: transparent;
+  opacity: 0.5;
+}
+
+/* Day Tiles */
+.react-calendar__tile {
+  border-radius: 8px;
+  padding: 0.75em 0.5em;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+/* Hover and Active Day */
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background-color: var(--primary);
+}
+
+/* Today's Date */
+.react-calendar__tile--now {
+  background: var(--primary);
+  text-decoration: underline;
+}
+
+/* Active/Selected Day (we don't use this, but good to style) */
+.react-calendar__tile--active {
+  background: var(--accent) !important;
+  color: var(--white);
+}
+
+/* Custom class for completed fast days */
+.react-calendar__tile.fast-completed {
+  background-color: var(--primary);
+  border: 2px solid var(--foreground);
+}

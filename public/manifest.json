@@ -1,0 +1,21 @@
+{
+  "name": "Intermittent Fasting PWA",
+  "short_name": "IF PWA",
+  "description": "A smart app to track your intermittent fasting.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f4f4",
+  "theme_color": "#FFFF00",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
